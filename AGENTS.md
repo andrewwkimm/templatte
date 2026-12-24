@@ -15,6 +15,15 @@
 - Do not commit, push, merge, publish, or delete remote data without explicit approval.
 - Add abstractions and quality gates only for current requirements or committed near-term work.
 
+## Decision records
+
+`docs/decisions/` records why non-obvious decisions were made. Read [`docs/decisions/README.md`](docs/decisions/README.md) before adding a record.
+
+- Treat a record as the reasoning behind a past decision, not as a standing instruction. Code, configuration, and this file state what is current.
+- Before relying on a record, check its assumptions against the current repository. While they hold, keep to the decision.
+- When an assumption no longer holds, or the record's reasoning is wrong, say so instead of following it silently, and add a superseding record with status `Proposed`.
+- Do not mark a record `Accepted`, `Rejected`, or `Superseded`. The maintainer decides.
+
 ## Architecture
 
 - Keep the first-party import graph acyclic. `make lint` runs Import Linter's `acyclic_siblings` contract.

@@ -224,7 +224,7 @@ def _configure_makefile(
 def _create_docs(root: Path, project_name: str) -> None:
     """Creates local MkDocs configuration without choosing a host."""
     docs = root / "docs"
-    docs.mkdir()
+    docs.mkdir(exist_ok=True)
     (docs / "index.md").write_text(f"# {project_name}\n")
     (root / "mkdocs.yml").write_text(
         f"site_name: {project_name}\n"
