@@ -54,7 +54,7 @@ jobs:
       - name: Check import contracts
         run: uv run lint-imports
 
-      - name: Type-check
+      - name: Type check
         run: uv run ty check
 
       - name: Test
