@@ -26,7 +26,7 @@ test:
 	uv run pytest --cov
 
 type-check:
-	uv run ty check tests
+	uv run ty check
 
 ################################################################################
 

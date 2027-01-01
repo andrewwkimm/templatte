@@ -55,7 +55,7 @@ jobs:
         run: uv run lint-imports
 
       - name: Type-check
-        run: uv run ty check tests
+        run: uv run ty check
 
       - name: Test
         run: uv run pytest --cov
