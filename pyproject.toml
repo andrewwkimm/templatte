@@ -63,7 +63,11 @@ lint.select = [
     "UP",   # pyupgrade
 ]
 
-lint.ignore = []
+lint.ignore = [
+    "PLR0913", # too many arguments; it counts keyword-only ones
+]
+
+lint.per-file-ignores = {"tests/**" = ["PLR2004"]} # literal values in assertions
 
 exclude = ["tests/data", ".venv", "build", "dist"]
 
