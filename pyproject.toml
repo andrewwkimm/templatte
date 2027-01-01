@@ -48,15 +48,18 @@ unsafe-fixes = true
 
 lint.select = [
     "B",    # bugbear
+    "BLE",  # blind except
     "C4",   # flake8-comprehensions
     "C90",  # mccabe
     "D",    # pydocstyle
     "E",    # pycodestyle
     "F",    # pyflakes
     "FLY",  # f-strings
+    "G",    # logging format
     "I",    # isort
     "PERF", # performance
     "PL",   # pylint-like
+    "PT",   # pytest style
     "PTH",  # pathlib
     "RUF",  # ruff-specific
     "SIM",  # simplify
