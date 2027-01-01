@@ -201,8 +201,8 @@ def _configure_makefile(
             "dist:\n"
             "\trm -rf dist\n"
             "\tuv build --wheel\n"
-            "\tuv run --isolated --with $$(find dist -type f -name '*.whl') "
-            f'python -c "import {module_name}"\n'
+            "\tcd $$(mktemp -d) && uv run --no-project --isolated "
+            f'--with $(CURDIR)/dist/*.whl python -c "import {module_name}"\n'
         )
         phony.append("dist")
 
